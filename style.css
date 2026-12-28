@@ -103,3 +103,41 @@ nav a,nav button{pointer-events:auto}
 .stat b{display:block;font-size:2.6rem;font-weight:900;line-height:1}
 .stat span{color:var(--orange);font-weight:600}
 :focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+
+/* Mobile center alignment (PC unchanged) */
+@media(max-width:768px){
+ body{text-align:center;overflow-x:hidden}
+ .wrap{margin-left:auto;margin-right:auto}
+ .hero-inner{justify-items:center;text-align:center}
+ .hero-text{text-align:center;display:flex;flex-direction:column;align-items:center}
+ .hero-title,.designing{text-align:center}
+ .btn-resume{margin-left:auto;margin-right:auto}
+ .portrait{margin-left:auto;margin-right:auto;left:auto;right:auto}
+ .hero-stats{justify-self:center;justify-content:center;text-align:center;margin-left:auto;margin-right:auto}
+ .hstat{text-align:center}
+ .sec-head{flex-direction:column;align-items:center;text-align:center}
+ .sec-head p{margin-left:auto;margin-right:auto}
+ .filters{justify-content:center}
+ .grid,.brands,.bento,.services,.tools,.contact-grid{justify-items:center}
+ .card,.brand,.tile,.service,.tool,.contact-card{width:100%;text-align:center;margin-left:auto;margin-right:auto}
+ .card-body{text-align:center}
+ .tile b.big{margin-left:auto;margin-right:auto}
+ .timeline{border-left:none;margin-left:0;text-align:center}
+ .job{padding:0 0 42px;text-align:center}
+ .job:before{left:50%;transform:translateX(-50%);top:-18px}
+ .job p{margin-left:auto;margin-right:auto}
+ .tool .icon{margin-left:auto;margin-right:auto}
+ .foot{flex-direction:column;justify-content:center;align-items:center;text-align:center}
+ footer{text-align:center}
+ .cta{justify-content:center}
+ .stats{justify-content:center}
+ .lead{margin-left:auto;margin-right:auto}
+ .navlinks{align-items:center;text-align:center}
+ img{margin-left:auto;margin-right:auto}
+}
+@media(max-width:480px){
+ .hero-stats{flex-direction:column;align-items:center;gap:22px}
+ .brands{grid-template-columns:1fr 1fr}
+ .btn-resume{padding:16px 34px}
+ section{padding:64px 0}
+}
